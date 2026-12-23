@@ -85,6 +85,9 @@ python quad_torque_freq_analysis_v2.py
 
 The GUI remembers your previous settings, allows pasting per-mouse moment arms directly from Excel, and provides live filename pattern matching against your selected input folder.
 
+<img width="1905" height="2062" alt="image" src="https://github.com/user-attachments/assets/731aa433-3617-44b4-8b92-100d7f0fa53b" />
+
+
 ### Command Line (CLI)
 
 Pass an input folder (and an optional output folder) to run headlessly:
@@ -171,6 +174,10 @@ Results are saved to the specified output directory (defaults to `<input_folder>
 
 * **Footer:** Summarizes sampling rate, filter settings, voltage-to-torque factor, script version, and any `Notes` flagged for that file.
 
+<img width="1100" height="990" alt="121L train_QC" src="https://github.com/user-attachments/assets/6b1145c4-3b5a-4408-be49-6d70ee964752" />
+
+
+
 #### Force-Frequency (`<file>_FF_QC.png`)
 
 * **Top Panel — Stimulus Channel:** Full stimulus trace with the detection threshold (dotted line) and vertical dashed lines for each train, colour-coded from light blue (lowest frequency) to dark blue (highest frequency) and labelled with the entered frequency (Hz).
@@ -180,3 +187,5 @@ Results are saved to the specified output directory (defaults to `<input_folder>
 * **Bottom-Right Panel — Peak Torque vs. Frequency:** Plots the resulting force-frequency curve ($\text{mN}\cdot\text{m}$ vs. Hz) so you can immediately spot non-monotonic points or frequency mismatches.
 
 * **Footer:** Summarizes processing parameters, script version, and any `Notes` (including pulse-rate mismatch warnings).
+
+<img width="1210" height="935" alt="image" src="https://github.com/user-attachments/assets/f6ebe8cf-eefc-4f35-8e73-6fa3b351f3f3" />
