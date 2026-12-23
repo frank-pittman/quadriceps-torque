@@ -1,6 +1,6 @@
 # quadriceps-torque
 
-A Python tool (GUI and CLI) for batch-processing *in vivo* quadriceps isometric contraction recordings exported from LabChart. It automatically detects stimulation trains, filters and baseline-corrects the force channel, computes peak torque, and generates Excel summaries and quality-control (QC) figures.
+A Python tool (GUI and CLI) for batch-processing *in vivo* quadriceps isometric torque measurements exported from LabChart. It automatically detects stimulation trains, filters and baseline-corrects the force channel, computes peak torque, and generates Excel summaries and quality-control (QC) figures.
 
 ## Analysis Modes
 
